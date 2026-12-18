@@ -277,6 +277,7 @@ Once registered you can define the dockerfile to use with `-f Dockerfile.aarch64
 
 ## Versions
 
+* **18.12.26:** - Update init steps to comply with the changes leading up to v1.
 * **11.09.26:** - Rebase to Ubuntu Resolute. Enable jemalloc to reduce memory footprint.
 * **05.07.25:** - Update init for version 0.8.7 compatibility.
 * **10.07.24:** - Rebase to Ubuntu Noble.

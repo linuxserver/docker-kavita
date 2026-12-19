@@ -1,11 +1,10 @@
 #!/usr/bin/with-contenv bash
 # shellcheck shell=bash
 
-if [[ ! -f "/config/appsettings.json" ]]; then
-    cp /defaults/appsettings-init.json /config/
-fi
-
 # permissions
+lsiown abc:abc \
+    /app/kavita
 lsiown -R abc:abc \
     /config \
-    /app/kavita/wwwroot/index.html
+    /app/kavita/wwwroot/index.html \
+    /app/kavita/appsettings-init.json
